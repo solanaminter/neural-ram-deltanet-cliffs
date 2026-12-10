@@ -1,0 +1,83 @@
+{
+  "device": "cuda",
+  "gpu_name": "NVIDIA A10",
+  "torch_version": "2.5.1+cu124",
+  "exp_a_runtime_sec": 21.28,
+  "exp_b_runtime_sec": 394.09,
+  "exp_c_runtime_sec": 14.79,
+  "exp_d_runtime_sec": 0.62,
+  "phase_fits": {
+    "deltanet_d32": {
+      "rho_c": 0.7087,
+      "rho_c_ci95": 0.0629,
+      "steepness_k": 2.993,
+      "transition_width_90_10": 1.4683,
+      "r2": 0.897,
+      "has_cliff": true
+    },
+    "gla_d32": {
+      "rho_c": 0.05,
+      "rho_c_ci95": 0.2096,
+      "steepness_k": 18.193,
+      "transition_width_90_10": 0.2415,
+      "r2": -1.4373,
+      "has_cliff": true
+    },
+    "kvcache_d32": {
+      "rho_c": null,
+      "rho_c_ci95": null,
+      "steepness_k": 0.0,
+      "transition_width_90_10": null,
+      "r2": 1.0,
+      "has_cliff": false
+    },
+    "deltanet_d64": {
+      "rho_c": 0.6317,
+      "rho_c_ci95": 0.0843,
+      "steepness_k": 2.306,
+      "transition_width_90_10": 1.9053,
+      "r2": 0.8318,
+      "has_cliff": true
+    },
+    "gla_d64": {
+      "rho_c": 0.05,
+      "rho_c_ci95": 1.4644,
+      "steepness_k": 31.291,
+      "transition_width_90_10": 0.1404,
+      "r2": -8.058,
+      "has_cliff": true
+    },
+    "kvcache_d64": {
+      "rho_c": null,
+      "rho_c_ci95": null,
+      "steepness_k": 0.0,
+      "transition_width_90_10": null,
+      "r2": 1.0,
+      "has_cliff": false
+    },
+    "deltanet_d128": {
+      "rho_c": 0.625,
+      "rho_c_ci95": 0.0749,
+      "steepness_k": 2.471,
+      "transition_width_90_10": 1.7782,
+      "r2": 0.8627,
+      "has_cliff": true
+    },
+    "gla_d128": {
+      "rho_c": 0.05,
+      "rho_c_ci95": 4.4105,
+      "steepness_k": 35.331,
+      "transition_width_90_10": 0.1244,
+      "r2": -19.2445,
+      "has_cliff": true
+    },
+    "kvcache_d128": {
+      "rho_c": null,
+      "rho_c_ci95": null,
+      "steepness_k": 0.0,
+      "transition_width_90_10": null,
+      "r2": 1.0,
+      "has_cliff": false
+    }
+  }
+}
