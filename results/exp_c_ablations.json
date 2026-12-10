@@ -1,0 +1,719 @@
+{
+  "experiment": "exp_c_ablations",
+  "d": 64,
+  "seeds": [
+    42,
+    137,
+    2025
+  ],
+  "runtime_sec": 14.79,
+  "alpha_ablation": [
+    {
+      "config": "alpha=1.000",
+      "alpha": 1.0,
+      "rho": 0.25,
+      "recall_mean": 0.75,
+      "recall_std": 0.22535,
+      "shannon_bpp_mean": 0.024571,
+      "effective_alpha": 1.0
+    },
+    {
+      "config": "alpha=1.000",
+      "alpha": 1.0,
+      "rho": 0.5,
+      "recall_mean": 0.46875,
+      "recall_std": 0.08268,
+      "shannon_bpp_mean": 0.029272,
+      "effective_alpha": 1.0
+    },
+    {
+      "config": "alpha=1.000",
+      "alpha": 1.0,
+      "rho": 0.625,
+      "recall_mean": 0.45,
+      "recall_std": 0.0433,
+      "shannon_bpp_mean": 0.034902,
+      "effective_alpha": 1.0
+    },
+    {
+      "config": "alpha=1.000",
+      "alpha": 1.0,
+      "rho": 0.75,
+      "recall_mean": 0.39583,
+      "recall_std": 0.09081,
+      "shannon_bpp_mean": 0.034353,
+      "effective_alpha": 1.0
+    },
+    {
+      "config": "alpha=1.000",
+      "alpha": 1.0,
+      "rho": 0.875,
+      "recall_mean": 0.39881,
+      "recall_std": 0.02728,
+      "shannon_bpp_mean": 0.035453,
+      "effective_alpha": 1.0
+    },
+    {
+      "config": "alpha=1.000",
+      "alpha": 1.0,
+      "rho": 1.0,
+      "recall_mean": 0.31771,
+      "recall_std": 0.02387,
+      "shannon_bpp_mean": 0.034471,
+      "effective_alpha": 1.0
+    },
+    {
+      "config": "alpha=0.999",
+      "alpha": 0.999,
+      "rho": 0.25,
+      "recall_mean": 0.75,
+      "recall_std": 0.21651,
+      "shannon_bpp_mean": 0.024437,
+      "effective_alpha": 0.999
+    },
+    {
+      "config": "alpha=0.999",
+      "alpha": 0.999,
+      "rho": 0.5,
+      "recall_mean": 0.44792,
+      "recall_std": 0.09021,
+      "shannon_bpp_mean": 0.028557,
+      "effective_alpha": 0.999
+    },
+    {
+      "config": "alpha=0.999",
+      "alpha": 0.999,
+      "rho": 0.625,
+      "recall_mean": 0.45,
+      "recall_std": 0.06614,
+      "shannon_bpp_mean": 0.035346,
+      "effective_alpha": 0.999
+    },
+    {
+      "config": "alpha=0.999",
+      "alpha": 0.999,
+      "rho": 0.75,
+      "recall_mean": 0.39583,
+      "recall_std": 0.11024,
+      "shannon_bpp_mean": 0.034781,
+      "effective_alpha": 0.999
+    },
+    {
+      "config": "alpha=0.999",
+      "alpha": 0.999,
+      "rho": 0.875,
+      "recall_mean": 0.40476,
+      "recall_std": 0.01031,
+      "shannon_bpp_mean": 0.034782,
+      "effective_alpha": 0.999
+    },
+    {
+      "config": "alpha=0.999",
+      "alpha": 0.999,
+      "rho": 1.0,
+      "recall_mean": 0.32292,
+      "recall_std": 0.03608,
+      "shannon_bpp_mean": 0.034091,
+      "effective_alpha": 0.999
+    },
+    {
+      "config": "alpha=0.995",
+      "alpha": 0.995,
+      "rho": 0.25,
+      "recall_mean": 0.77083,
+      "recall_std": 0.1301,
+      "shannon_bpp_mean": 0.024647,
+      "effective_alpha": 0.995
+    },
+    {
+      "config": "alpha=0.995",
+      "alpha": 0.995,
+      "rho": 0.5,
+      "recall_mean": 0.45833,
+      "recall_std": 0.07217,
+      "shannon_bpp_mean": 0.026231,
+      "effective_alpha": 0.995
+    },
+    {
+      "config": "alpha=0.995",
+      "alpha": 0.995,
+      "rho": 0.625,
+      "recall_mean": 0.44167,
+      "recall_std": 0.07638,
+      "shannon_bpp_mean": 0.032203,
+      "effective_alpha": 0.995
+    },
+    {
+      "config": "alpha=0.995",
+      "alpha": 0.995,
+      "rho": 0.75,
+      "recall_mean": 0.38194,
+      "recall_std": 0.10486,
+      "shannon_bpp_mean": 0.033443,
+      "effective_alpha": 0.995
+    },
+    {
+      "config": "alpha=0.995",
+      "alpha": 0.995,
+      "rho": 0.875,
+      "recall_mean": 0.38691,
+      "recall_std": 0.01031,
+      "shannon_bpp_mean": 0.031795,
+      "effective_alpha": 0.995
+    },
+    {
+      "config": "alpha=0.995",
+      "alpha": 0.995,
+      "rho": 1.0,
+      "recall_mean": 0.3125,
+      "recall_std": 0.01562,
+      "shannon_bpp_mean": 0.031645,
+      "effective_alpha": 0.995
+    },
+    {
+      "config": "alpha=0.990",
+      "alpha": 0.99,
+      "rho": 0.25,
+      "recall_mean": 0.75,
+      "recall_std": 0.10825,
+      "shannon_bpp_mean": 0.023084,
+      "effective_alpha": 0.99
+    },
+    {
+      "config": "alpha=0.990",
+      "alpha": 0.99,
+      "rho": 0.5,
+      "recall_mean": 0.4375,
+      "recall_std": 0.05413,
+      "shannon_bpp_mean": 0.023599,
+      "effective_alpha": 0.99
+    },
+    {
+      "config": "alpha=0.990",
+      "alpha": 0.99,
+      "rho": 0.625,
+      "recall_mean": 0.41667,
+      "recall_std": 0.06292,
+      "shannon_bpp_mean": 0.028034,
+      "effective_alpha": 0.99
+    },
+    {
+      "config": "alpha=0.990",
+      "alpha": 0.99,
+      "rho": 0.75,
+      "recall_mean": 0.36806,
+      "recall_std": 0.07316,
+      "shannon_bpp_mean": 0.028991,
+      "effective_alpha": 0.99
+    },
+    {
+      "config": "alpha=0.990",
+      "alpha": 0.99,
+      "rho": 0.875,
+      "recall_mean": 0.36309,
+      "recall_std": 0.01031,
+      "shannon_bpp_mean": 0.027782,
+      "effective_alpha": 0.99
+    },
+    {
+      "config": "alpha=0.990",
+      "alpha": 0.99,
+      "rho": 1.0,
+      "recall_mean": 0.29687,
+      "recall_std": 0.03125,
+      "shannon_bpp_mean": 0.026391,
+      "effective_alpha": 0.99
+    },
+    {
+      "config": "alpha=0.980",
+      "alpha": 0.98,
+      "rho": 0.25,
+      "recall_mean": 0.72917,
+      "recall_std": 0.09547,
+      "shannon_bpp_mean": 0.02272,
+      "effective_alpha": 0.98
+    },
+    {
+      "config": "alpha=0.980",
+      "alpha": 0.98,
+      "rho": 0.5,
+      "recall_mean": 0.41667,
+      "recall_std": 0.01804,
+      "shannon_bpp_mean": 0.021278,
+      "effective_alpha": 0.98
+    },
+    {
+      "config": "alpha=0.980",
+      "alpha": 0.98,
+      "rho": 0.625,
+      "recall_mean": 0.41667,
+      "recall_std": 0.01443,
+      "shannon_bpp_mean": 0.023575,
+      "effective_alpha": 0.98
+    },
+    {
+      "config": "alpha=0.980",
+      "alpha": 0.98,
+      "rho": 0.75,
+      "recall_mean": 0.33333,
+      "recall_std": 0.05512,
+      "shannon_bpp_mean": 0.0202,
+      "effective_alpha": 0.98
+    },
+    {
+      "config": "alpha=0.980",
+      "alpha": 0.98,
+      "rho": 0.875,
+      "recall_mean": 0.31548,
+      "recall_std": 0.01031,
+      "shannon_bpp_mean": 0.022764,
+      "effective_alpha": 0.98
+    },
+    {
+      "config": "alpha=0.980",
+      "alpha": 0.98,
+      "rho": 1.0,
+      "recall_mean": 0.27604,
+      "recall_std": 0.02387,
+      "shannon_bpp_mean": 0.020383,
+      "effective_alpha": 0.98
+    },
+    {
+      "config": "alpha=0.950",
+      "alpha": 0.95,
+      "rho": 0.25,
+      "recall_mean": 0.60417,
+      "recall_std": 0.15729,
+      "shannon_bpp_mean": 0.016271,
+      "effective_alpha": 0.95
+    },
+    {
+      "config": "alpha=0.950",
+      "alpha": 0.95,
+      "rho": 0.5,
+      "recall_mean": 0.34375,
+      "recall_std": 0.03125,
+      "shannon_bpp_mean": 0.012879,
+      "effective_alpha": 0.95
+    },
+    {
+      "config": "alpha=0.950",
+      "alpha": 0.95,
+      "rho": 0.625,
+      "recall_mean": 0.31667,
+      "recall_std": 0.01443,
+      "shannon_bpp_mean": 0.013684,
+      "effective_alpha": 0.95
+    },
+    {
+      "config": "alpha=0.950",
+      "alpha": 0.95,
+      "rho": 0.75,
+      "recall_mean": 0.25,
+      "recall_std": 0.04167,
+      "shannon_bpp_mean": 0.010603,
+      "effective_alpha": 0.95
+    },
+    {
+      "config": "alpha=0.950",
+      "alpha": 0.95,
+      "rho": 0.875,
+      "recall_mean": 0.26786,
+      "recall_std": 0.01786,
+      "shannon_bpp_mean": 0.014066,
+      "effective_alpha": 0.95
+    },
+    {
+      "config": "alpha=0.950",
+      "alpha": 0.95,
+      "rho": 1.0,
+      "recall_mean": 0.23958,
+      "recall_std": 0.02386,
+      "shannon_bpp_mean": 0.011889,
+      "effective_alpha": 0.95
+    },
+    {
+      "config": "adaptive",
+      "alpha": 0.998,
+      "rho": 0.25,
+      "recall_mean": 0.72917,
+      "recall_std": 0.20091,
+      "shannon_bpp_mean": 0.023977,
+      "effective_alpha": 0.997708
+    },
+    {
+      "config": "adaptive",
+      "alpha": 0.998,
+      "rho": 0.5,
+      "recall_mean": 0.45833,
+      "recall_std": 0.10045,
+      "shannon_bpp_mean": 0.027876,
+      "effective_alpha": 0.997718
+    },
+    {
+      "config": "adaptive",
+      "alpha": 0.998,
+      "rho": 0.625,
+      "recall_mean": 0.45,
+      "recall_std": 0.06614,
+      "shannon_bpp_mean": 0.034862,
+      "effective_alpha": 0.997751
+    },
+    {
+      "config": "adaptive",
+      "alpha": 0.998,
+      "rho": 0.75,
+      "recall_mean": 0.39583,
+      "recall_std": 0.11599,
+      "shannon_bpp_mean": 0.034559,
+      "effective_alpha": 0.997737
+    },
+    {
+      "config": "adaptive",
+      "alpha": 0.998,
+      "rho": 0.875,
+      "recall_mean": 0.39286,
+      "recall_std": 0.01786,
+      "shannon_bpp_mean": 0.033062,
+      "effective_alpha": 0.99776
+    },
+    {
+      "config": "adaptive",
+      "alpha": 0.998,
+      "rho": 1.0,
+      "recall_mean": 0.31771,
+      "recall_std": 0.03932,
+      "shannon_bpp_mean": 0.033559,
+      "effective_alpha": 0.997733
+    }
+  ],
+  "key_ablation": [
+    {
+      "key_geometry": "orthonormal",
+      "rho": 0.25,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "ber_mean": 0.0,
+      "frobenius_norm": 3.9643
+    },
+    {
+      "key_geometry": "orthonormal",
+      "rho": 0.5,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "ber_mean": 0.0,
+      "frobenius_norm": 5.5592
+    },
+    {
+      "key_geometry": "orthonormal",
+      "rho": 0.625,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "ber_mean": 0.0,
+      "frobenius_norm": 6.1913
+    },
+    {
+      "key_geometry": "orthonormal",
+      "rho": 0.75,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "ber_mean": 0.0,
+      "frobenius_norm": 6.7617
+    },
+    {
+      "key_geometry": "orthonormal",
+      "rho": 0.875,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "ber_mean": 0.0,
+      "frobenius_norm": 7.2681
+    },
+    {
+      "key_geometry": "orthonormal",
+      "rho": 1.0,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "ber_mean": 0.0,
+      "frobenius_norm": 7.7434
+    },
+    {
+      "key_geometry": "orthonormal",
+      "rho": 1.125,
+      "recall_mean": 0.74537,
+      "recall_std": 0.04878,
+      "ber_mean": 0.0625,
+      "frobenius_norm": 7.8215
+    },
+    {
+      "key_geometry": "orthonormal",
+      "rho": 1.25,
+      "recall_mean": 0.57917,
+      "recall_std": 0.01443,
+      "ber_mean": 0.12552,
+      "frobenius_norm": 7.6074
+    },
+    {
+      "key_geometry": "isotropic",
+      "rho": 0.25,
+      "recall_mean": 0.75,
+      "recall_std": 0.22535,
+      "ber_mean": 0.03646,
+      "frobenius_norm": 3.9765
+    },
+    {
+      "key_geometry": "isotropic",
+      "rho": 0.5,
+      "recall_mean": 0.46875,
+      "recall_std": 0.08268,
+      "ber_mean": 0.1224,
+      "frobenius_norm": 5.5592
+    },
+    {
+      "key_geometry": "isotropic",
+      "rho": 0.625,
+      "recall_mean": 0.44167,
+      "recall_std": 0.05774,
+      "ber_mean": 0.12917,
+      "frobenius_norm": 6.1013
+    },
+    {
+      "key_geometry": "isotropic",
+      "rho": 0.75,
+      "recall_mean": 0.40278,
+      "recall_std": 0.10277,
+      "ber_mean": 0.15972,
+      "frobenius_norm": 6.6583
+    },
+    {
+      "key_geometry": "isotropic",
+      "rho": 0.875,
+      "recall_mean": 0.40476,
+      "recall_std": 0.01031,
+      "ber_mean": 0.18006,
+      "frobenius_norm": 6.6429
+    },
+    {
+      "key_geometry": "isotropic",
+      "rho": 1.0,
+      "recall_mean": 0.32292,
+      "recall_std": 0.02386,
+      "ber_mean": 0.20312,
+      "frobenius_norm": 7.0441
+    },
+    {
+      "key_geometry": "isotropic",
+      "rho": 1.125,
+      "recall_mean": 0.2963,
+      "recall_std": 0.04877,
+      "ber_mean": 0.2147,
+      "frobenius_norm": 7.1501
+    },
+    {
+      "key_geometry": "isotropic",
+      "rho": 1.25,
+      "recall_mean": 0.275,
+      "recall_std": 0.05728,
+      "ber_mean": 0.25208,
+      "frobenius_norm": 7.3219
+    },
+    {
+      "key_geometry": "correlated",
+      "rho": 0.25,
+      "recall_mean": 0.47917,
+      "recall_std": 0.09547,
+      "ber_mean": 0.09115,
+      "frobenius_norm": 3.8113
+    },
+    {
+      "key_geometry": "correlated",
+      "rho": 0.5,
+      "recall_mean": 0.35417,
+      "recall_std": 0.04774,
+      "ber_mean": 0.17057,
+      "frobenius_norm": 5.3414
+    },
+    {
+      "key_geometry": "correlated",
+      "rho": 0.625,
+      "recall_mean": 0.21667,
+      "recall_std": 0.05204,
+      "ber_mean": 0.18542,
+      "frobenius_norm": 5.8436
+    },
+    {
+      "key_geometry": "correlated",
+      "rho": 0.75,
+      "recall_mean": 0.20833,
+      "recall_std": 0.02084,
+      "ber_mean": 0.20486,
+      "frobenius_norm": 6.3348
+    },
+    {
+      "key_geometry": "correlated",
+      "rho": 0.875,
+      "recall_mean": 0.22024,
+      "recall_std": 0.01031,
+      "ber_mean": 0.24331,
+      "frobenius_norm": 6.5165
+    },
+    {
+      "key_geometry": "correlated",
+      "rho": 1.0,
+      "recall_mean": 0.14062,
+      "recall_std": 0.01563,
+      "ber_mean": 0.26107,
+      "frobenius_norm": 6.7311
+    },
+    {
+      "key_geometry": "correlated",
+      "rho": 1.125,
+      "recall_mean": 0.2037,
+      "recall_std": 0.01604,
+      "ber_mean": 0.24884,
+      "frobenius_norm": 7.0215
+    },
+    {
+      "key_geometry": "correlated",
+      "rho": 1.25,
+      "recall_mean": 0.14583,
+      "recall_std": 0.02602,
+      "ber_mean": 0.27761,
+      "frobenius_norm": 7.1919
+    }
+  ],
+  "length_ablation": [
+    {
+      "arch": "deltanet",
+      "length": 64,
+      "rho": 0.625,
+      "recall_mean": 0.43333,
+      "recall_std": 0.03819,
+      "ber_mean": 0.13542
+    },
+    {
+      "arch": "gla",
+      "length": 64,
+      "rho": 0.625,
+      "recall_mean": 0.15,
+      "recall_std": 0.0866,
+      "ber_mean": 0.19584
+    },
+    {
+      "arch": "kvcache",
+      "length": 64,
+      "rho": 0.625,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "ber_mean": 0.0
+    },
+    {
+      "arch": "deltanet",
+      "length": 128,
+      "rho": 0.625,
+      "recall_mean": 0.425,
+      "recall_std": 0.0433,
+      "ber_mean": 0.14063
+    },
+    {
+      "arch": "gla",
+      "length": 128,
+      "rho": 0.625,
+      "recall_mean": 0.1,
+      "recall_std": 0.09014,
+      "ber_mean": 0.27084
+    },
+    {
+      "arch": "kvcache",
+      "length": 128,
+      "rho": 0.625,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "ber_mean": 0.0
+    },
+    {
+      "arch": "deltanet",
+      "length": 256,
+      "rho": 0.625,
+      "recall_mean": 0.475,
+      "recall_std": 0.025,
+      "ber_mean": 0.11771
+    },
+    {
+      "arch": "gla",
+      "length": 256,
+      "rho": 0.625,
+      "recall_mean": 0.05,
+      "recall_std": 0.025,
+      "ber_mean": 0.31563
+    },
+    {
+      "arch": "kvcache",
+      "length": 256,
+      "rho": 0.625,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "ber_mean": 0.0
+    },
+    {
+      "arch": "deltanet",
+      "length": 512,
+      "rho": 0.625,
+      "recall_mean": 0.44167,
+      "recall_std": 0.05774,
+      "ber_mean": 0.12917
+    },
+    {
+      "arch": "gla",
+      "length": 512,
+      "rho": 0.625,
+      "recall_mean": 0.05,
+      "recall_std": 0.0,
+      "ber_mean": 0.34792
+    },
+    {
+      "arch": "kvcache",
+      "length": 512,
+      "rho": 0.625,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "ber_mean": 0.0
+    }
+  ],
+  "beta_ablation": [
+    {
+      "beta": 0.5,
+      "rho": 0.75,
+      "recall_mean": 0.3125,
+      "recall_std": 0.02083,
+      "frobenius_norm": 3.7111
+    },
+    {
+      "beta": 0.75,
+      "rho": 0.75,
+      "recall_mean": 0.36805,
+      "recall_std": 0.08674,
+      "frobenius_norm": 5.0989
+    },
+    {
+      "beta": 1.0,
+      "rho": 0.75,
+      "recall_mean": 0.40278,
+      "recall_std": 0.10277,
+      "frobenius_norm": 6.6583
+    },
+    {
+      "beta": 1.25,
+      "rho": 0.75,
+      "recall_mean": 0.32639,
+      "recall_std": 0.06365,
+      "frobenius_norm": 8.6194
+    },
+    {
+      "beta": 1.5,
+      "rho": 0.75,
+      "recall_mean": 0.18056,
+      "recall_std": 0.07316,
+      "frobenius_norm": 11.5144
+    }
+  ]
+}
